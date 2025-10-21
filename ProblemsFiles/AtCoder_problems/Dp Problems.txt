@@ -1,0 +1,126 @@
+first 
+
+https://codeforces.com/blog/entry/20284
+DP problems
+
+https://atcoder.jp/contests/tdpc DP
+
+https://leetcode.com/discuss/general-discussion/662866/DP-for-Beginners-Problems-or-Patterns-or-Sample-Solutions
+
+
+https://github.com/the-hyp0cr1t3/CC/blob/master/Beginner%20Topics/%5BS6%5D%20Boohoo%7E%20It's%20dp%20time%20(again)/to%20do.txt
+
+https://codeforces.com/blog/entry/67679
+
+Bitmask dp
+Tree dp
+SOS dp
+Matrix Exponentiation
+
+* [Bitmasks](https://www.hackerearth.com/practice/algorithms/dynamic-programming/bit-masking/tutorial/)
+* [Sum over subsets (SoS)](https://codeforces.com/blog/entry/45223)
+* [DP on trees](https://codeforces.com/blog/entry/20935)
+
+## Matrix exponentiation
+* [Modular arithmetic, combinatorics and exponentiation](https://codeforces.com/blog/entry/78873)
+
+https://codeforces.com/blog/entry/93914
+
+[Tutorial](http://zobayer.blogspot.com/2010/11/matrix-exponentiation.html)\
+[Another good read](https://codeforces.com/blog/entry/67776)\
+[Errichto video](https://www.youtube.com/watch?v=eMXNWcbw75E_)\
+[Optimized to O(k^2 logN) using Cayley Hamilton theorem](https://discuss.codechef.com/t/linear-recurrence-using-cayley-hamilton-theorem/6776)
+
+#### Problems
+* [Spoj FIBOFAST](https://www.spoj.com/problems/FIBOFAST/)
+* [SPOJ Mpow](https://www.spoj.com/problems/MPOW/)
+* [SPOJ FiboSum](https://www.spoj.com/problems/FIBOSUM/cstart=10)
+* [Codeforces 185 A](https://codeforces.com/contest/185/problem/A)
+* [Codeforces 166 E](https://codeforces.com/problemset/problem/166/E)
+* [Codeforces 1117 D](https://codeforces.com/problemset/problem/1117/D)
+* [Mat expo training contest (Errichto)](https://codeforces.com/gym/102644)
+
+
+
+
+
+Flipping Game - 327A
+Cut Ribbon - 189A
+Letter - 180C
+Dynasty Puzzles - 191A
+The Great Julya Calendar - 331C1
+Boredom - 455A
+Woodcutters - 545C
+New Skateboard - 268B
+Vacations - 698A
+Money for Nothing - ICPC 2017
+Guardians of the Lunatics - IOI 2014
+Chef and Bitwise OR Operation - CHEFAOR
+Lannister Army - LARMY
+Ciel and Gondolas - 321E
+Parquet - 26C
+Formula 1 - 1519
+Mosaic - ICPC Regionals 2009 North America Southeast USA
+Circuits - ICPC China Archive
+Blocks for kids - PBOARD
+Grid Tiling - BTCODE_J
+DOJO Corridor I - DOJ1
+DOJO Corridor II - DOJ2
+Tiling a WxH Grid With Dominoes - MNTILE
+The dojo s corridor - M5TILE
+Tiling a Grid With Dominoes - GNY07H
+Tri Tiling - p10918
+Tiling - p10359
+Happy Cactus - 1268E
+Making Shapes - 1290F
+Strange Function - 1310E
+Array Shrinking - 1312E
+Assigning Fares - 1322F
+Decreasing Heights - 1353F
+Rotating Substrings - 1363F
+
+UVA(825, 10337, 11341, 116, 10036)
+SRM(311-2-2, 352-2-2, 387-2-3)
+UVA(10130, 10131, 531, 10066, 103, 111, 562, 10819, 10100, 481, 497, 231, 10534, 10192, 10405, 10635, 10949), LiveArchive(2931), SRM502-1-2, SRM395-2-3
+UVA(147, 357, 674.10198), Codeforces-D2-478D (Red-Green Towers)
+TC(CuttingBitString, Stamp, SentenceDecomposition, MessageMess)
+UVA (10003, 348), SRM533-1-1(CasketOfStar), SRM240-1-3(MailArchiving)
+ UVA(10739, 11404), TC(PalindromizationDiv1)
+UVA(10617), SPOJ(Alphacode), TC(BadSubstring, FIELDDiagrams, ForbiddenStrings, Lottery, AdjacentSwaps, HillHike, Flags)
+
+build output UVA (526, 10453, 10739, 11404, 607, 11753, 662, 757)
+
+
+
+Prefix Sum 
+Lecture Sleep - 961B
+Count Triangles - 1355C
+Little Girl and Maximum Sum - 276C
+Another Problem on Strings - 165C
+A and B and Interesting Substrings - 519D
+"Or" Game - 578B
+Ilya and Queries - 313B
+Prison - ABC127C
+Number of Ways - 466C
+Functions again - 788A
+Treasure Island - 106D
+Stripe - 18C
+Hacker, pack your bags! - 822C
+Nikita and string - 877B
+Maximum Absurdity - 332B
+Balanced Substring - 873B
+dp contest
+https://vjudge.net/contest/366268#overview
+https://vjudge.net/contest/422730
+
+https://leetcode.com/discuss/general-discussion/662866/dp-for-beginners-problems-patterns-sample-solutions
+
+https://codeforces.com/blog/entry/70018
+
+https://progvar.fun/problemsets/dp-patterns
+
+https://vjudge.net/contest/434417#problem/I
+
+https://apps.topcoder.com/forums/?module=Thread&start=0&threadID=700080
+https://apps.topcoder.com/forums/?module=Thread&start=0&threadID=697369
+https://apps.topcoder.com/forums/?module=Thread&start=0&threadID=697925

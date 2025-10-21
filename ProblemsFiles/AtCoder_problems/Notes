@@ -1,0 +1,73 @@
+Here is how I practice:
+
+    Fix rating range (Keep tags hidden) and open random problem, If i am not able to think anything about it in first 10-50 minutes (depends on problem actually), I leave that problem and move on to another.
+
+    After a day or when I feel refreshed, I come back to that problem and try it again.
+
+    After good 2-3 tries (plural of try :p) if I am unable to solve it, I read its editorial but not complete. I stop at first point where I find something new and then think about problem in that direction. [Editorial with hints makes it easier :)]
+
+    If I still cannot solve I read the editorial try to understand it (but I don't look at the code).
+
+    If I still fail to code I check the editorialist or other's code ( jiangly special mentions ^_^).
+
+    Even if I solve it in first try I still check out the editorial and other top coder's code (unless the problem is too easy) to find any better way to implement. But in case I fail to solve it before taking hints or reading editorial, I note it down in my pocket diary and then after some weeks (time gap depends on whether I actually remember the editorial code or not) I try to solve it again.
+
+    I don't choose 2000+ rated problem for practice but if I, by stalking submissions of people in my peer group, find them I give them a try.
+
+
+
+Adhoc Ideas :-
+https://codeforces.com/blog/entry/85172
+
+
+take notes and explain the solutions :-
+
+1 - https://www.codechef.com/START20B/problems/WRDVLS math + data strucuters
+rather than I think how I can find the contribute of the subarray on answer ,
+i reverse my think to how the numbers contribute to answer and you reduce the compleixtes ,
+from (N*N) to N.
+
+2 -https://atcoder.jp/contests/abc141/tasks/abc141_d data structures
+to make optimal solution we always find the max element and divide it with 2 and repeat the opreations until the number of disccount tickts finished ,to implement this we use priority queue data sturcuters.
+
+3 - https://atcoder.jp/contests/abc142/tasks/abc142_d number theory
+to solve this problems we need to find the common divisors between A, B ,ok it's obvious that ,
+the the common div is also the common div of gcd(A,B) , ok if we find the primes factors of 
+gcd(A,B) so the answer is numbers of primes factors of gcd(A,B).
+
+4- https://codeforces.com/problemset/problem/1536/C gcd + map .
+to find the ratio between D , K we just compute the the pair of D/gcd(d,k) , K/gcd(d,k) ,
+into a map data structures when we find the frequently of it increment it.
+
+5- small to large method:-
+https://codeforces.com/contest/1620/submission/140359268
+small to large trick :- its a trick used to speed your code when you need to put all elements of vector A to B such that vector B size less than vector A , you just swap the two vectors 
+
+6- Count Number of pairs of equal elements in array:-
+https://codeforces.com/contest/1527/problem/C
+first we need to maintain ans sum all prefix indexes of same element and add to the ANS ,
+why? if the position i of element in arr and and there j prev element if we need to count all subsegments we will count [j , i] , [j-1 , i] ,[j-2 , i] ,..., [1, i] . its all start and end position.
+
+7- if(a[j] - a[i] == j- i) { a[j] -j = a[i] - i;} same diffrence
+https://codeforces.com/problemset/problem/1520/D
+
+8- C. New Year and Permutation
+https://codeforces.com/problemset/problem/1284/C
+the problem says that we need to count the number of pairs (l , r) that the 
+max(range(l,r) )- min(range(l,r)) == r - l.
+ok actually we can brute forces on all possible len and get the answer with multiply the 
+(n-len+1)*permutate(len) * permutate(n-len+1); why permutate(n-len+1) because we have n-len numbers in array and we have a block of len we can shrink it as a single number ok.
+
+9-
+Number Theory
+count the number of unordered pairs that the Gcd(x, y) equals 1 and Sum(x,y) equals 2000,
+the factor of 2000 equals (2^4, 5^3) ,to solve this we think in reverse order rather than find the number of unordered pairs that the Gcd(x,y) equal 1 , we looking for the Gcd(x,y) Not equals 1 that is the factor of 2000 (2, 5) ,we find the number of pairs that Gcd(x,y) equal 2 add to 
+Gcd(x,y) equals 5 and subtract Gcd(x,y) = 10 (5*2).
+
+10- G Years
+https://codeforces.com/problemset/problem/1424/G
+actually to solve this problems we save the death && alive in a array and sort it when we find
+negative in the flag of the pair we decrease the number of alive people and when we find plus one as a flag we increase and take the max on each step.
+
+11- if we have two numbers and we want to do pow(2 , n*m) ,we can make it like this
+pow(pow(2 , n) , m).

@@ -1,0 +1,29 @@
+Important Link :-
+https://davidaltizio.web.illinois.edu/mathlinks.html
+
+Modulo arithmatics
+https://codeforces.com/blog/entry/72527
+
+https://codeforces.com/blog/entry/24160?locale=en
+
+*Sums of Arithmetic Progressions
+S(n) = n/2*(2*a+(n-1)*d)
+a :- is the inital term
+d :- is the common diffrence
+n :- is the number of terms
+
+*Sums of geometric progression
+S(n) = a*((r^n) - 1)/r-1
+a :- is the inital term
+r :- is the common ratio
+n :- is the number of terms
+
+S(oo) = a / r-1
+oo :- infinty
+
+
+*product any coprime with n produces integer coprime with n fact
+
+
+Problems To Solve:-
+https://codeforces.com/blog/entry/49494

@@ -1,0 +1,206 @@
+https://github.com/Errichto/youtube/wiki/Learning-resources
+
+https://atcoder-tags.herokuapp.com/explain
+atcoder category
+
+https://docs.google.com/spreadsheets/d/15CK3SvWQqck-KVU6z9zVJoW0-Rikylapw9v8eXxVDGo/edit#gid=0
+problems make you learn
+
+https://github.com/the-hyp0cr1t3/CC/tree/master/Beginner%20Topics
+good for beginners
+
+
+https://codeforces.com/blog/entry/91363
+https://codeforces.com/blog/entry/55274
+https://codeforces.com/blog/entry/78873
+https://artofproblemsolving.com/community/c90633h1291397 number theory.
+https://codeforces.cc/group/3Yfvg96Ezo/contests....
+https://blog.shahjalalshohag.com/topic-list/
+https://cf-solver.netlify.app/
+
+
+//Combinatorics:-
+https://www.topcoder.com/thrive/articles/Basics%20of%20Combinatorics.
+https://brilliant.org/wiki/combinatorics/?subtopic=counting&chapter=combinations
+
+https://brilliant.org/discrete-mathematics/ math
+
+// dp and prefix sum 
+https://gautambitmaskdp.blogspot.com/
+
+1561/D1 ,977/F,1324/E,909/C,1061/C,245/H,540/D,5/C,1353/E
+607/B,1132/F,730/J ,2/B,1359/D,577/B,1557/C,1572/A,1551/E,
+429/B
+
+https://atcoder.jp/contests/agc017/tasks/agc017_a dp count.
+https://codeforces.com/contest/1272/problem/D prefix && suffix.
+https://atcoder.jp/contests/agc040/tasks/agc040_a dp
+https://atcoder.jp/contests/abc186/tasks/abc186_d prefix sum .
+https://atcoder.jp/contests/abc177/tasks/abc177_c suffx sum .
+https://atcoder.jp/contests/abc125/tasks/abc125_c prefix && suffx gcd
+https://codeforces.com/problemset/problem/1555/C prefix && suffx sum. 
+https://atcoder.jp/contests/abc127/tasks/abc127_c prefix sum.
+https://atcoder.jp/contests/abc087/tasks/arc090_a suffx && prefix sum
+https://codeforces.com/contest/1560/problem/D g ,bs ,math , string
+https://atcoder.jp/contests/abc215/tasks/abc215_d factorize
+https://atcoder.jp/contests/abc193/tasks/abc193_c factor .
+https://atcoder.jp/contests/arc105/tasks/arc105_b gcd
+https://atcoder.jp/contests/abc067/tasks/arc078_a prefix sum for Explain.
+
+dp editorials
+https://codeforces.com/blog/entry/70018
+
+//Answer Queries:-
+https://atcoder.jp/contests/abc229/tasks/abc229_e dsu (x)
+
+// Graph:-
+https://atcoder.jp/contests/abc070/tasks/abc070_d dfs queries.
+https://atcoder.jp/contests/abc213/tasks/abc213_d dfs euler tour.
+https://atcoder.jp/contests/abl/tasks/abl_c connected component .
+https://atcoder.jp/contests/abc068/tasks/arc079_a graph +brute force
+
+// Complete Search && Complexity.
+
+inference varibles:-
+https://atcoder.jp/contests/diverta2019/tasks/diverta2019_b brute force.
+https://atcoder.jp/contests/abc088/tasks/abc088_c brute force xxx .
+https://atcoder.jp/contests/abc145/tasks/abc145_c np xxx.
+https://atcoder.jp/contests/abc079/tasks/abc079_c complete search x.
+https://codeforces.com/problemset/problem/1560/D brute forces cf style xxx 
+https://codeforces.com/problemset/problem/1555/D brute forces and prefix sum x.
+https://codeforces.com/problemset/problem/1234/D brute forces 26  xx.
+https://atcoder.jp/contests/abc150/tasks/abc150_c NP.
+https://codeforces.com/group/n0lnomayC5/contest/244827/problem/A recursive .
+https://atcoder.jp/contests/abc054/tasks/abc054_b brute forces
+https://codeforces.com/problemset/problem/1097/B recursive  xxx.
+https://atcoder.jp/contests/abc098/tasks/abc098_b brute force
+https://atcoder.jp/contests/abc195/tasks/abc195_c brute force .
+https://atcoder.jp/contests/aising2020/tasks/aising2020_c brute force 
+https://atcoder.jp/contests/abc196/tasks/abc196_c brute force .
+https://atcoder.jp/contests/abc194/tasks/abc194_c brute force .
+https://atcoder.jp/contests/code-festival-2017-qualc/tasks/ code_festival_2017_qualc_b great Complete search.
+https://atcoder.jp/contests/code-festival-2017-qualb/tasks/code_festival_2017_qualb_b double Map .
+
+https://atcoder.jp/contests/code-festival-2017-quala/tasks/code_festival_2017_quala_b brute forces
+https://atcoder.jp/contests/arc106/tasks/arc106_a complexity && bf.
+https://atcoder.jp/contests/abc133/tasks/abc133_c bf + thinking
+https://atcoder.jp/contests/abc201/tasks/abc201_c Complete Search .
+https://atcoder.jp/contests/abc166/tasks/abc166_c brute forces graph.
+https://atcoder.jp/contests/abc181/tasks/abc181_c bf .
+https://atcoder.jp/contests/abc075/tasks/abc075_b brute force.
+https://atcoder.jp/contests/abc166/tasks/abc166_d brute force & TC
+https://atcoder.jp/contests/keyence2019/tasks/keyence2019_b brute force
+&string
+https://atcoder.jp/contests/abc045/tasks/abc045_b simulation xxx.
+https://atcoder.jp/contests/agc016/tasks/agc016_a try all char .xxx
+https://atcoder.jp/contests/abc128/tasks/abc128_c bitmasking.
+
+
+// STL && Sorting && CC. 
+https://atcoder.jp/contests/abc061/tasks/abc061_c sorting .
+https://atcoder.jp/contests/keyence2019/tasks/keyence2019_c pq.
+https://atcoder.jp/contests/agc002/tasks/agc002_b map ipp...
+https://atcoder.jp/contests/abc042/tasks/abc042_b sorting
+https://atcoder.jp/contests/abc151/tasks/abc151_c map intersting.
+https://atcoder.jp/contests/abc082/tasks/abc082_b sorting greedy
+https://atcoder.jp/contests/abc159/tasks/abc159_d stl math.
+https://atcoder.jp/contests/abc137/tasks/abc137_c sort math.
+https://atcoder.jp/contests/abc072/tasks/arc082_a stl.
+https://atcoder.jp/contests/abc155/tasks/abc155_c stl
+https://atcoder.jp/contests/abc063/tasks/arc075_a sorting stl.
+https://atcoder.jp/contests/abc208/tasks/abc208_c sorting 
+https://atcoder.jp/contests/arc086/tasks/arc086_a sorting freq.
+https://atcoder.jp/contests/abc217/tasks/abc217_e multiset pair.
+https://codeforces.com/problemset/problem/1498/B multiset .
+https://codeforces.com/problemset/problem/998/B multiset sorting .
+https://atcoder.jp/contests/abc141/tasks/abc141_d priority queue .
+https://codeforces.com/contest/1619/problem/E priority queue .
+https://atcoder.jp/contests/abc127/tasks/abc127_d priority queue .
+https://atcoder.jp/contests/abc066/tasks/arc077_a deque .
+https://atcoder.jp/contests/abc217/tasks/abc217_d set binary search.
+https://atcoder.jp/contests/abc082/tasks/arc087_a map + thinking.
+
+
+
+// Utilities
+https://atcoder.jp/contests/abc218/tasks/abc218_d Coordinate Compression
+https://atcoder.jp/contests/abc213/tasks/abc213_c Coordinate Compression.
+
+
+
+// Math :-
+
+https://atcoder.jp/contests/arc114/tasks/arc114_a lcm & Complete S
+https://atcoder.jp/contests/agc028/tasks/agc028_a NT lcm & gcd.
+https://atcoder.jp/contests/abc070/tasks/abc070_c NT lcm.
+https://atcoder.jp/contests/abc142/tasks/abc142_d gcd prime factors.
+https://atcoder.jp/contests/abc139/tasks/abc139_d
+https://atcoder.jp/contests/abc126/tasks/abc126_c probability.
+https://atcoder.jp/contests/abc131/tasks/abc131_c inclusion exclusion xxx
+https://codeforces.com/contest/1164 math contest .
+
+
+// Thinking .
+https://atcoder.jp/contests/agc032/tasks/agc032_a great for thinking.
+https://atcoder.jp/contests/abc123/tasks/abc123_c xxx
+https://atcoder.jp/contests/agc009/tasks/agc009_a backward .
+https://atcoder.jp/contests/abc094/tasks/arc095_a thinking +sorting.
+https://codeforces.com/problemset/problem/1272/C thinking .xxx
+https://codeforces.com/problemset/problem/1472/D multiset . xxx 
+https://atcoder.jp/contests/arc091/tasks/arc091_a thinking + math. xxx
+https://atcoder.jp/contests/agc015/tasks/agc015_a finaly result .xxx
+https://atcoder.jp/contests/abc199/tasks/abc199_c thinking & Optm.
+https://atcoder.jp/contests/abc049/tasks/abc049_b thinking.
+
+// Binary Search && 2P.
+https://atcoder.jp/contests/arc069/tasks/arc069_a Binary search & Math
+https://atcoder.jp/contests/abc056/tasks/arc070_a binary search || linear search + xxx example .
+https://atcoder.jp/contests/abc063/tasks/arc075_b binary search.
+https://atcoder.jp/contests/abc212/tasks/abc212_c Two_pointers .
+https://codeforces.com/contest/1561/problem/C binary search vf trick.
+
+
+
+
+// Good edutorials . 
+https://codeforces.com/blog/entry/92170 dp atcoder .
+https://codeforces.com/blog/entry/43256 dynamic programming
+https://codeforces.com/group/n0lnomayC5/blog tranning
+https://github.com/hkirat/Algorithmic-Resources#dynamic-programming
+
+bitmask :-
+https://codeforces.com/blog/entry/93716 bitmask
+https://codeforces.com/blog/entry/18169 bitmask
+https://dev.to/abhi824/bitsets-bit-manipulations-and-bitmasks-questions-p2g bitmask
+https://codeforces.com/gym/344975 bitmask
+https://codeforces.com/gym/344975 bitmask.
+
+https://atcoder.jp/contests/abc086/tasks/abc086_b sdcpc
+
+https://www.youtube.com/watch?v=GyVF88Fa1Iw
+
+
+//Practice website 
+
+http://mathforces.com/problems/38/ for math stuff.
+https://proclubdaiict.wordpress.com/2015/08/24/how-to-solve-competitive-programming-questions-with-queries
+for queries problems...
+
+https://codeforces.com/gym/103158 Kick off
+https://atcoder.jp/contests/dp/tasks
+http://cfladders.rf.gd/ladderC
+https://docs.google.com/spreadsheets/d/1LvT5nxjnXr_qIQAwe-3qjPHqmRb3c9kDMJmZIG4SH1w/edit#gid=855203541
+
+
+https://codeforces.com/blog/entry/55274 topics wise problems
+
+    Algorithms, Complexity, O-notation, Recursion
+    Sorting and Binary Search
+    Dynamic Programming
+    Graphs, DFS, SCC finding
+    Graphs, Shortest paths, BFS, Dijkstra's algorithm
+    Strings, Prefix-function, Z-function
+    Segment Tree
+
+binary search
+https://codeforces.com/blog/entry/102502

@@ -1,0 +1,19 @@
+Hi i'm Rashed ,and i here to explain some point on tkinter and its functions , somethings like pack , gird,place in geometry ,
+i hope all of you to enjoin 
+
+refief (
+    FLAT
+    RAISED
+    SUNKEN
+    GROOVE
+    RIDGE
+)
+we can use any one from this tuple for style in tkinter
+
+* padx and pady for make space between button , label , etc ...
+
+how to create menu in tkinter 
+
+firstly you do instans from Menu like this 
+menu= Menu(root) ===>> root = Tk()
+next step consist from 
